@@ -1,0 +1,13 @@
+{
+  "itemGroup.nohibernation": "Example Mod Tab",
+  "block.nohibernation.example_block": "Example Block",
+  "item.nohibernation.example_item": "Example Item",
+
+  "nohibernation.configuration.title": "No Hibernation Configs",
+  "nohibernation.configuration.section.nohibernation.common.toml": "No Hibernation Configs",
+  "nohibernation.configuration.section.nohibernation.common.toml.title": "No Hibernation Configs",
+  "nohibernation.configuration.secondsPerHungerPoint": "Seconds per hunger point",
+  "nohibernation.configuration.onlyAfk": "Apply only on AFK players",
+  "nohibernation.configuration.afkTimer": "Seconds until AFK",
+  "nohibernation.configuration.belowOne": "Allow starvation"
+}
